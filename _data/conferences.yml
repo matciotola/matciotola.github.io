@@ -4,7 +4,7 @@ main:
     authors: Giuseppe Guarino, <strong>Matteo Ciotola</strong>, Giuseppe Scarpa
     conference_short: SCIA 2025
     conference: Scandinavian Conference on Image Analysis <strong>(SCIA)</strong>, 2025.
-    pdf: https://link.springer.com/content/pdf/10.1007/978-3-031-95918-9.pdf
+    pdf: https://link.springer.com/chapter/10.1007/978-3-031-95918-9_6
     page: https://link.springer.com/chapter/10.1007/978-3-031-95918-9_6
     bibtex: ./bibs/zeroshot-scia.txt
 
@@ -39,7 +39,7 @@ main:
     conference: IEEE International Geoscience and Remote Sensing Symposium <strong>(IGARSS)</strong>, 2024.
     pdf: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10641593
     page: https://ieeexplore.ieee.org/abstract/document/10641593
-    bibtex: ./bibs/balance-igarss.txt
+    bibtex: ./bibs/hybrid_gsa_cnn-igarss.txt
 
   - title: Pansharpening by Efficient and Fast Unsupervised Target-Adaptive CNN
     authors: <strong>Matteo Ciotola</strong>, Giuseppe Guarino, Antonio Mazza, Giovanni Poggi, Giuseppe Scarpa

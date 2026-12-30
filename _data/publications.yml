@@ -14,9 +14,9 @@ main:
     authors: <strong>Matteo Ciotola</strong>, Giuseppe Guarino, Antonio Mazza, Giovanni Poggi, Giuseppe Scarpa
     conference_short: MDPI RS
     conference: MDPI Remote Sensing, 2025.
-    pdf: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11053838
+    pdf: https://www.mdpi.com/2072-4292/17/12/1983/pdf
     code: https://github.com/matciotola/Sentinel2-SR-Toolbox
-    page: https://ieeexplore.ieee.org/abstract/document/11053838
+    page: https://www.mdpi.com/2072-4292/17/12/1983
     bibtex: ./bibs/s2tool.txt
     image: ./assets/img/articles/s2tool.jpeg
 
@@ -34,8 +34,8 @@ main:
     authors: <strong>Matteo Ciotola</strong>, Giuseppe Guarino, Giuseppe Scarpa
     conference_short: MDPI RS
     conference: MDPI Remote Sensing, 2024.
-    pdf: https://www.mdpi.com/2072-4292/17/12/1983/pdf?version=1749455588
-    page: https://www.mdpi.com/2072-4292/17/12/1983
+    pdf: https://www.mdpi.com/2072-4292/16/16/3014/pdf
+    page: https://www.mdpi.com/2072-4292/16/16/3014
     bibtex: ./bibs/balance.txt
     image: ./assets/img/articles/balance.png
 

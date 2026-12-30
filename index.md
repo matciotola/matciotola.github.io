@@ -16,10 +16,10 @@ Since 2025, I have been serving as Chair of the Young Professionals Affinity Gro
 
 
 ## News
-- **[Aug. 2025]** I have presented the work ["Pixel-wise Coregistration-at-loss For Enhanced CNN-Based Pansharpening"]() at IGARSS 2025 in Brisbane, Australia.
+- **[Aug. 2025]** I have presented the work ["Pixel-wise Coregistration-at-loss For Enhanced CNN-Based Pansharpening"](https://ieeexplore.ieee.org/abstract/document/11243771) at IGARSS 2025 in Brisbane, Australia.
 - **[Jun. 2025]** We have presented the work ["A Spectral-Preserving Zero-Shot Technique for Hyperspectral Pansharpening"](https://link.springer.com/chapter/10.1007/978-3-031-95918-9_6) at SCIA 2025 in Reykjavik, Iceland.
-- **[Jun. 2025]** Our paper ["Zero-Shot Hyperspectral Pansharpening Using Hysteresis-Based Tuning for Spectral Quality Control"](https://ieeexplore.ieee.org/abstract/document/11053838) has been accepted to MDPI Remote Sensing.
-- **[Jun. 2025]** Our paper ["A Comprehensive Benchmarking Framework for Sentinel-2 Sharpening: Methods, Dataset, and Evaluation Metrics](https://www.mdpi.com/2072-4292/17/12/1983) has been accepted to MDPI Remote Sensing.
+- **[Jun. 2025]** Our paper ["Zero-Shot Hyperspectral Pansharpening Using Hysteresis-Based Tuning for Spectral Quality Control"](https://ieeexplore.ieee.org/abstract/document/11053838) has been accepted to IEEE Transactions on Geoscience and Remote Sensing.
+- **[Jun. 2025]** Our paper ["A Comprehensive Benchmarking Framework for Sentinel-2 Sharpening: Methods, Dataset, and Evaluation Metrics"](https://www.mdpi.com/2072-4292/17/12/1983) has been accepted to MDPI Remote Sensing.
 - **[Jan. 2025]** I have been appointed Chair of the Young Professionals Affinity Group of the IEEE Italy Section.
 
 
