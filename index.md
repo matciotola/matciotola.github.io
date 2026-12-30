@@ -4,7 +4,7 @@ layout: homepage
 
 ## About Me
 
-I received my B.Sc. and M.Sc. degrees (summa cum laude) in Automation Engineering and my Ph.D. degree in Information Technology and Electrical Engineering (ITEE) from the University of Naples Federico II, Italy, in 2018, 2020, and 2024, respectively. I am currently an Assistant Professor at the same university and a member of the Image Processing Research Group (GRIP).
+I received my B.Sc. degree and my M.Sc. degree (summa cum laude) in Automation Engineering, and my Ph.D. degree in Information Technology and Electrical Engineering (ITEE) from the University of Naples Federico II, Italy, in 2018, 2020, and 2024, respectively. I am currently an Assistant Professor at the same university and a member of the Image Processing Research Group (GRIP).
 
 My research focuses on deep learning for remote sensing and image processing, particularly image fusion, super-resolution, pansharpening, and co-registration.
 
