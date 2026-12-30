@@ -1,0 +1,10 @@
+@INPROCEEDINGS{Ciotola2025CoregIGARSS,
+  author={Ciotola, Matteo and Guarino, Giuseppe and Pacifici, Fabio and Scarpa, Giuseppe},
+  title={Pixel-Wise Coregistration-at-Loss for Enhanced CNN-based Pansharpening},
+  booktitle={IGARSS 2025 - 2025 IEEE International Geoscience and Remote Sensing Symposium},
+  year={2025},
+  volume={},
+  number={},
+  pages={1713-1717},
+  doi={10.1109/IGARSS55030.2025.11243771}
+}

@@ -80,3 +80,12 @@ blockquote { background: var(--global-bg-color); border-left: 2px solid var(--gl
 .publications ol.bibliography li div.abstract.hidden.open { border-color: var(--global-text-color); }
 
 .publications ol.bibliography li .teaser { border-radius: 8px; box-shadow: 3px 3px 6px #888; height: 123px; width: 270px; margin-top: 5px; margin-left: 5px; margin-bottom: 5px; object-fit: cover; }
+
+/* Without a teaser image, put the badge above the title instead of over it. */
+.publications .pub-row:not(:has(.teaser)) { display: block; }
+
+.publications .pub-row:not(:has(.teaser)) .col-sm-9 { width: auto; }
+
+.publications .pub-row:not(:has(.teaser)) .abbr { width: auto; height: auto; margin-bottom: 0; }
+
+.publications .pub-row:not(:has(.teaser)) .abbr abbr { position: static; }

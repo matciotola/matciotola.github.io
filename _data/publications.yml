@@ -1,5 +1,29 @@
 main:
 
+  - title: "HEADS: An End-to-End Adversarial Framework for Heterogeneous Semi-Supervised Domain Adaptation"
+    authors: Giuseppe Guarino, Cássio F. Dantas, Dino Ienco, Raffaele Gaetano, Gemine Vivone, <strong>Matteo Ciotola</strong>, Giuseppe Scarpa
+    conference_short: Springer ML
+    conference: Machine Learning, 2026.
+    pdf: https://hal.science/hal-05691669v1/file/Machine_Learning_Journal_2026___SSHDA___Guarino%20%281%29.pdf
+    page: https://link.springer.com/article/10.1007/s10994-026-07090-2
+    bibtex: ./bibs/heads.txt
+
+  - title: A Novel Deep Learning Framework Combining Optical-SAR Data to Generate Gap-Free 20 m LAI Time Series for Crop Monitoring
+    authors: Juan Li, Dino Ienco, Raffaele Gaetano, <strong>Matteo Ciotola</strong>, Blanca Mateo-Herrera, Zhiqiang Xiao, Marie Weiss
+    conference_short: IEEE JSTARS
+    conference: IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing, 2026.
+    pdf: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11458768
+    page: https://ieeexplore.ieee.org/abstract/document/11458768
+    bibtex: ./bibs/lai-s1s2.txt
+
+  - title: "SAHARA: Heterogeneous Semi-Supervised Transfer Learning With Adversarial Adaptation and Dynamic Pseudo-Labeling"
+    authors: Giuseppe Guarino, Cássio F. Dantas, Dino Ienco, Raffaele Gaetano, Gemine Vivone, <strong>Matteo Ciotola</strong>, Giuseppe Scarpa
+    conference_short: IEEE GRSL
+    conference: IEEE Geoscience and Remote Sensing Letters, 2026.
+    pdf: https://hal.science/hal-05370697/document
+    page: https://ieeexplore.ieee.org/abstract/document/11261842
+    bibtex: ./bibs/sahara.txt
+
   - title: Zero-Shot Hyperspectral Pansharpening Using Hysteresis-Based Tuning for Spectral Quality Control
     authors: Giuseppe Guarino, <strong>Matteo Ciotola</strong>, Gemine Vivone, Giovanni Poggi, Giuseppe Scarpa
     conference_short: IEEE TGRS
@@ -29,6 +53,14 @@ main:
     page: https://ieeexplore.ieee.org/document/10804644
     bibtex: ./bibs/hstool.txt
     image: ./assets/img/articles/hstool.jpeg
+
+  - title: Unsupervised Pansharpening Using ConvNets
+    authors: <strong>Matteo Ciotola</strong>, Giuseppe Scarpa
+    conference_short: Book Chapter
+    conference: Super-Resolution for Remote Sensing, Springer, 2024.
+    pdf: https://link.springer.com/chapter/10.1007/978-3-031-68106-6_7
+    page: https://link.springer.com/chapter/10.1007/978-3-031-68106-6_7
+    bibtex: ./bibs/convnets-chapter.txt
 
   - title: An Unsupervised CNN-Based Pansharpening Framework with Spectral-Spatial Fidelity Balance
     authors: <strong>Matteo Ciotola</strong>, Giuseppe Guarino, Giuseppe Scarpa

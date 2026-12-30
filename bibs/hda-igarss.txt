@@ -1,0 +1,10 @@
+@INPROCEEDINGS{Guarino2025HDAIGARSS,
+  author={Guarino, Giuseppe and Dantas, Cássio F. and Ienco, Dino and Gaetano, Raffaele and Vivone, Gemine and Ciotola, Matteo and Scarpa, Giuseppe},
+  title={Adversarial Feature Disentanglement for Semi-Supervised Heterogeneous Domain Adaptation},
+  booktitle={IGARSS 2025 - 2025 IEEE International Geoscience and Remote Sensing Symposium},
+  year={2025},
+  volume={},
+  number={},
+  pages={7385-7389},
+  doi={10.1109/IGARSS55030.2025.11243869}
+}

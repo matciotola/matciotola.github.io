@@ -1,0 +1,10 @@
+@ARTICLE{Li2026LAI,
+  author={Li, Juan and Ienco, Dino and Gaetano, Raffaele and Ciotola, Matteo and Mateo-Herrera, Blanca and Xiao, Zhiqiang and Weiss, Marie},
+  title={A Novel Deep Learning Framework Combining Optical-SAR Data to Generate Gap-Free 20 m LAI Time Series for Crop Monitoring},
+  journal={IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing},
+  year={2026},
+  volume={19},
+  number={},
+  pages={15854-15871},
+  doi={10.1109/JSTARS.2026.3678902}
+}

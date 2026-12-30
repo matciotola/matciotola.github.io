@@ -1,5 +1,29 @@
 main:
 
+  - title: Real-Data-Driven Deep Learning Method for SAR Image Super-Resolution
+    authors: Ronghua Guo, <strong>Matteo Ciotola</strong>, Giampaolo Ferraioli, Gianfranco Fornaro, Vito Pascazio, Giuseppe Scarpa, Gilda Schirinzi, Sergio Vitale
+    conference_short: EUSAR 2026
+    conference: European Conference on Synthetic Aperture Radar <strong>(EUSAR)</strong>, 2026.
+    pdf: https://doi.org/10.30420/456729168
+    page: https://doi.org/10.30420/456729168
+    bibtex: ./bibs/sar-sr-eusar.txt
+
+  - title: Pixel-Wise Coregistration-at-Loss for Enhanced CNN-based Pansharpening
+    authors: <strong>Matteo Ciotola</strong>, Giuseppe Guarino, Fabio Pacifici, Giuseppe Scarpa
+    conference_short: IGARSS 2025
+    conference: IEEE International Geoscience and Remote Sensing Symposium <strong>(IGARSS)</strong>, 2025.
+    pdf: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11243771
+    page: https://ieeexplore.ieee.org/abstract/document/11243771
+    bibtex: ./bibs/coreg-igarss.txt
+
+  - title: Adversarial Feature Disentanglement for Semi-Supervised Heterogeneous Domain Adaptation
+    authors: Giuseppe Guarino, Cássio F. Dantas, Dino Ienco, Raffaele Gaetano, Gemine Vivone, <strong>Matteo Ciotola</strong>, Giuseppe Scarpa
+    conference_short: IGARSS 2025
+    conference: IEEE International Geoscience and Remote Sensing Symposium <strong>(IGARSS)</strong>, 2025.
+    pdf: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11243869
+    page: https://ieeexplore.ieee.org/abstract/document/11243869
+    bibtex: ./bibs/hda-igarss.txt
+
   - title: A Spectral-Preserving Zero-Shot Technique for Hyperspectral Pansharpening
     authors: Giuseppe Guarino, <strong>Matteo Ciotola</strong>, Giuseppe Scarpa
     conference_short: SCIA 2025

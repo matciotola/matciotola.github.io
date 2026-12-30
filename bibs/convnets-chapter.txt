@@ -1,0 +1,10 @@
+@INCOLLECTION{Ciotola2024ConvNetsChapter,
+  author={Ciotola, Matteo and Scarpa, Giuseppe},
+  title={Unsupervised Pansharpening Using ConvNets},
+  booktitle={Super-Resolution for Remote Sensing},
+  year={2024},
+  publisher={Springer Nature Switzerland},
+  pages={233-278},
+  isbn={978-3-031-68106-6},
+  doi={10.1007/978-3-031-68106-6_7}
+}

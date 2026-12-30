@@ -1,0 +1,10 @@
+@ARTICLE{Guarino2026HEADS,
+  author={Guarino, Giuseppe and Dantas, Cássio F. and Ienco, Dino and Gaetano, Raffaele and Vivone, Gemine and Ciotola, Matteo and Scarpa, Giuseppe},
+  title={HEADS: An End-to-End Adversarial Framework for Heterogeneous Semi-Supervised Domain Adaptation},
+  journal={Machine Learning},
+  year={2026},
+  volume={115},
+  number={7},
+  pages={159},
+  doi={10.1007/s10994-026-07090-2}
+}

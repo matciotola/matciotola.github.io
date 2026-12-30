@@ -1,0 +1,9 @@
+@INPROCEEDINGS{Guo2026SARSR,
+  author={Guo, Ronghua and Ciotola, Matteo and Ferraioli, Giampaolo and Fornaro, Gianfranco and Pascazio, Vito and Scarpa, Giuseppe and Schirinzi, Gilda and Vitale, Sergio},
+  title={Real-Data-Driven Deep Learning Method for SAR Image Super-Resolution},
+  booktitle={EUSAR 2026 - 16th European Conference on Synthetic Aperture Radar},
+  year={2026},
+  publisher={VDE Verlag GmbH},
+  pages={894-899},
+  doi={10.30420/456729168}
+}

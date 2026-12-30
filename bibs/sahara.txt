@@ -1,0 +1,10 @@
+@ARTICLE{Guarino2026SAHARA,
+  author={Guarino, Giuseppe and Dantas, Cássio F. and Ienco, Dino and Gaetano, Raffaele and Vivone, Gemine and Ciotola, Matteo and Scarpa, Giuseppe},
+  title={SAHARA: Heterogeneous Semi-Supervised Transfer Learning With Adversarial Adaptation and Dynamic Pseudo-Labeling},
+  journal={IEEE Geoscience and Remote Sensing Letters},
+  year={2026},
+  volume={23},
+  number={},
+  pages={1-5},
+  doi={10.1109/LGRS.2025.3635269}
+}
